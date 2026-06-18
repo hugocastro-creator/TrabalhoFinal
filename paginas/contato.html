@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+
+    <link rel="icon" href="../midia/favicon.ico">
+    <link rel="stylesheet" href="../estilos/layout.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Contato</h1>
+    </header>
+
+    <nav>
+
+        <figure>
+            <img class="logo" src="../midia/logo.png" alt="Logo Capoeira">
+        </figure>
+
+        <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="../paginas/sobre.html">História</a></li>
+            <li><a href="../paginas/internacional.html">Influência Internacional</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <form id="formulario">
+
+            <fieldset>
+                <legend>Formulário de Contato para receber mais informações</legend>
+
+                <label for="ipNome">Nome</label>
+                <input type="text" id="ipNome" required>
+
+                <label for="ipEmail">E-mail</label>
+                <input type="email" id="ipEmail" required>
+
+                <label for="ipNascimento">Data de nascimento</label>
+                <input type="date" id="ipNascimento">
+
+                <label for="slSexo">Sexo</label>
+                <select id="slSexo">
+                    <option value="">Selecione...</option>
+                    <option value="Masculino">Masculino</option>
+                    <option value="Feminino">Feminino</option>
+                </select>
+
+                <label for="slModalidade">Modalidade favorita</label>
+                <select id="slModalidade">
+                    <option value="">Selecione...</option>
+                    <option value="Angola">Angola</option>
+                    <option value="Regional">Regional</option>
+                    <option value="Contemporânea">Contemporânea</option>
+                </select>
+
+                <label for="slPais">País de interesse</label>
+                <select id="slPais">
+                    <option value="">Selecione...</option>
+                    <option value="Brasil">Brasil</option>
+                    <option value="Estados Unidos">Estados Unidos</option>
+                    <option value="França">França</option>
+                    <option value="Japão">Japão</option>
+                </select>
+
+                <label for="taMensagem">Mensagem</label>
+                <textarea id="taMensagem" rows="5"></textarea>
+
+                <button onclick="mostrarDadosForm(event)">
+                    Enviar
+                </button>
+
+                <button type="reset">
+                    Limpar
+                </button>
+
+            </fieldset>
+
+        </form>
+
+        <h2 id="resposta"></h2>
+
+        <p id="pNome"></p>
+        <p id="pEmail"></p>
+        <p id="pNascimento"></p>
+        <p id="pSexo"></p>
+        <p id="pModalidade"></p>
+        <p id="pPais"></p>
+        <p id="pMensagem"></p>
+
+    </main>
+
+    <footer>
+        <p>Desenvolvido para fins educacionais - 2026</p>
+    </footer>
+
+    <script src="../js/contato.js"></script>
+
+</body>
+
+</html>
